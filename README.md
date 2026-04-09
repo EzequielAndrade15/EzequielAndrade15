@@ -1,16 +1,31 @@
-## Hi there 👋
+<h1 align="center">hey there 👋</h1>
 
-<!--
-**EzequielAndrade15/EzequielAndrade15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+###
 
-Here are some ideas to get you started:
+<h3 align="left">👩‍💻  About Me</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###
+
+<p align="left">I'm Ezequiel Andrade from Brazil<br><br>✨ Creating bugs since 2024<br>📚 I'm currently learning Python, backend development<br>🎯 Goals: Build solid projects and improve my coding skills.</p>
+
+###
+
+<h3 align="left">🛠 Language and tools</h3>
+
+###
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+</div>
+
+###
+
+<h3 align="left">🎓 Education & Certifications</h3>
+
+###
+
+<br clear="both">
+
+<p align="left">IT Technician - FAETERJ (Brazil)<br>Endpoint Security - Cisco<br>Introduction to Cybersecurity - Cisco</p>
+
+###
